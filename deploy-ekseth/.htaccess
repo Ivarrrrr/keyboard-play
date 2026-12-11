@@ -1,0 +1,6 @@
+# Kids Letter Computer - keep shared hosting from caching stale JS/CSS
+# while this is being set up / updated. Safe to remove later once the
+# deployed files stop changing.
+<IfModule mod_headers.c>
+  Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+</IfModule>

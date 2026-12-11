@@ -1,0 +1,94 @@
+/*
+ * Kids Letter Computer (web version) - page chrome
+ * ===================================================
+ * Everything the *app itself* draws (text, emoji, background color) is
+ * rendered on the <canvas> by app.js/emoji.js - this stylesheet only
+ * covers the page shell around it: making the canvas fill the screen with
+ * no scrollbars/selection/cursor fuss, and the "press to start" overlay
+ * (see index.html for why that exists at all).
+ */
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #000;
+  /* No mouse, no menus - same "nothing for a 4-year-old to accidentally
+     trigger" intent as the Pi version. */
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+body.started {
+  cursor: none;
+}
+
+#canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+}
+
+#start-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(160deg, #11324a 0%, #1a1a2e 100%);
+  z-index: 10;
+}
+
+#start-card {
+  text-align: center;
+  color: #fff;
+  font-family: "DejaVu Sans", Arial, Helvetica, sans-serif;
+  padding: 2rem 3rem;
+}
+
+#start-emoji {
+  font-size: 5rem;
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+#start-card h1 {
+  font-size: clamp(1.5rem, 4vw, 2.75rem);
+  margin: 0 0 1.5rem;
+  font-weight: 700;
+}
+
+#start-button {
+  font-family: inherit;
+  font-size: clamp(1.2rem, 3vw, 2rem);
+  font-weight: 700;
+  padding: 0.9em 1.8em;
+  border: none;
+  border-radius: 999px;
+  background: #ffd166;
+  color: #1a1a2e;
+  cursor: pointer;
+}
+
+#start-button:hover,
+#start-button:focus {
+  background: #ffdd8a;
+}
+
+#start-button:active {
+  transform: translateY(1px);
+}
+
+#start-hint {
+  margin-top: 1.2rem;
+  font-size: clamp(0.85rem, 1.6vw, 1.1rem);
+  opacity: 0.75;
+}

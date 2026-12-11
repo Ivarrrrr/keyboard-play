@@ -1,0 +1,46 @@
+[Unit]
+Description=Kids Letter Computer (kiosk)
+# Start after the console is ready to log in, but we don't actually need a
+# login shell - we draw straight to /dev/fb0 ourselves (see fb_backend.py).
+After=local-fs.target systemd-user-sessions.service getty@tty1.service
+Conflicts=getty@tty1.service
+
+[Service]
+Type=simple
+# Run as a normal, unprivileged user (not root) that is in the 'video' and
+# 'input' groups so it can read the keyboard and draw to the framebuffer,
+# plus 'tty' so it can put tty1 into graphics mode (see fb_backend.py).
+# This Pi (bokstavpi) is dedicated entirely to this app, so it runs as the
+# device's own login user instead of a separate low-privilege account -
+# change both of these if you'd rather keep a dedicated "kidspi" user.
+User=bokstavpi
+Group=bokstavpi
+
+# On this specific hardware (Raspberry Pi 1 Model B+, Rev 1.2), the modern
+# vc4-kms-v3d/vc4-fkms-v3d DRM/KMS driver (what SDL2's "kmsdrm" video
+# driver uses) negotiates successfully at every level - mode-setting,
+# framebuffer binding, even GPU-accelerated rendering confirmed via
+# `kmscube` - but never actually produces a visible picture on the
+# monitor, across every resolution, color depth, and both KMS overlays
+# tried. So main.py bypasses SDL2/DRM entirely on this device: it draws
+# straight into /dev/fb0 and reads the keyboard via evdev (see
+# fb_backend.py for the full story and mechanism). Because of that, this
+# service needs none of the DRM-master/PAMName=login machinery an SDL2-
+# kmsdrm kiosk service would otherwise need - no TTYReset/TTYVHangup/
+# TTYVTDisallocate/PAMName here, on purpose.
+TTYPath=/dev/tty1
+StandardInput=null
+StandardOutput=journal
+StandardError=journal
+
+Environment=SDL_NOMOUSE=1
+Environment=SDL_AUDIODRIVER=dummy
+
+WorkingDirectory=/opt/kids-computer
+ExecStart=/usr/bin/python3 /opt/kids-computer/main.py
+
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

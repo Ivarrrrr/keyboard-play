@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Barnas bokstavdatamaskin</title>
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<canvas id="canvas"></canvas>
+
+<!--
+  Why this overlay exists at all (it has no equivalent in the Pi/pygame
+  version): browsers only grant Fullscreen API access in direct response
+  to a user gesture (click/tap/keypress), so the page can't silently take
+  over the whole screen the instant it loads the way a pygame kiosk
+  process can. This same click also solves a second, unrelated problem
+  for free: if this page is embedded in an iframe (e.g. a kiosk-rpi
+  display screen), nothing else would ever focus that iframe, so without
+  a startup click here, keyboard events typed by the child might never
+  reach this page at all. See app.js's module docstring.
+-->
+<div id="start-overlay">
+  <div id="start-card">
+    <div id="start-emoji">🔤</div>
+    <h1>Barnas bokstavdatamaskin</h1>
+    <button id="start-button" type="button">Trykk her for å starte</button>
+    <p id="start-hint">Blir fullskjerm - trykk Esc for å avslutte fullskjerm igjen.</p>
+  </div>
+</div>
+
+<!--
+  Relative paths (not "/static/...") are deliberate: this same index.html
+  works unchanged whether it's served from a domain root (python app.py ->
+  http://localhost:8090/) or from a subdirectory (e.g.
+  https://example.com/kidscomputer/) - a static-hosting deployment target
+  this app was explicitly designed to support. See README.md.
+-->
+<script src="static/config.js"></script>
+<script src="static/words.js"></script>
+<script src="static/alphabet_game.js"></script>
+<script src="static/emoji.js"></script>
+<script src="static/app.js"></script>
+<script>
+  // Kick off the optional extra_words.txt fetch as early as possible (see
+  // words.js) - non-blocking, WORDS already has the full built-in list
+  // from the moment the script loads, this just adds any bonus words on
+  // top once the fetch resolves.
+  loadExtraWords();
+
+  const canvas = document.getElementById("canvas");
+  const overlay = document.getElementById("start-overlay");
+  const startButton = document.getElementById("start-button");
+
+  let app = null;
+
+  function sizeCanvasToWindow() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    if (app) app.handleResize(window.innerWidth, window.innerHeight);
+  }
+  sizeCanvasToWindow();
+  window.addEventListener("resize", sizeCanvasToWindow);
+
+  function start() {
+    overlay.style.display = "none";
+    document.body.classList.add("started");
+
+    // Best-effort fullscreen - if it's refused (e.g. this page is inside
+    // an iframe without the "allowfullscreen" attribute, or the browser
+    // just doesn't support it), the app still works fine windowed, so
+    // failures here are silently ignored rather than shown as an error.
+    const el = document.documentElement;
+    const request = el.requestFullscreen || el.webkitRequestFullscreen;
+    if (request) {
+      request.call(el).catch(() => {});
+    }
+
+    sizeCanvasToWindow();
+    app = new KidsComputer(canvas);
+    app.start();
+  }
+
+  startButton.addEventListener("click", start);
+  // A keypress also starts it (handy for a keyboard-only kiosk where
+  // clicking isn't convenient) - any key works, it's just "press
+  // something to begin".
+  window.addEventListener(
+    "keydown",
+    (e) => {
+      if (overlay.style.display !== "none") start();
+    },
+    { once: false }
+  );
+</script>
+</body>
+</html>

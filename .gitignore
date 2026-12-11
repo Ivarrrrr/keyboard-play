@@ -1,0 +1,12 @@
+# Python virtualenvs - machine-specific (legacy-pi1-pygame/venv is 40+ MB
+# and has symlinks pointing at this Mac's own Python install, so it
+# wouldn't even work if committed and cloned elsewhere anyway).
+venv/
+__pycache__/
+*.pyc
+
+# OS cruft
+.DS_Store
+
+# Local env/secrets, if any ever get added later
+.env
