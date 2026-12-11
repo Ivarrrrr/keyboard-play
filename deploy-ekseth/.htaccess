@@ -4,3 +4,10 @@
 <IfModule mod_headers.c>
   Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
 </IfModule>
+
+# The emoji pictures never change once published - let browsers keep them.
+<IfModule mod_headers.c>
+  <FilesMatch "\.png$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+</IfModule>

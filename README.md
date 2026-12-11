@@ -106,6 +106,28 @@ Kilder:
   etter fornavn, alle navn brukt av minst 200 personer i et av årene
   2013-2025). SSB publiserer ikke sjeldnere navn.
 
+### Bilde-emoji (ca. 860 stk.)
+
+Utover de 22 håndtegnede emojiene finnes et stort sett ekte emoji-bilder i
+`static/emoji/<kodepunkt>.png`, med `static/emoji_words.json` som kobler norske
+ord til dem ("hest" gir hest, "pizza" gir pizza, "bil" gir en tilfeldig bil
+osv. - ca. 2 000 ord). Tilfeldige reaksjoner på navn og vanlige ord trekker
+mest fra dette settet også. Bildene lastes først når de trengs; mangler
+filene, brukes bare de håndtegnede.
+
+Settet er valgt ut for en 4-åring (ingen alkohol, våpen, røyking, religiøse
+bygninger, osv.) og bygges på nytt med `python3 -I tools/build_emoji.py --out
+web/static` (husk å kopiere resultatet til `deploy-ekseth/static/`).
+
+Kilder:
+
+- Bilder: [Noto Emoji](https://github.com/googlefonts/noto-emoji), Google,
+  [Apache License 2.0](https://github.com/googlefonts/noto-emoji/blob/main/LICENSE).
+- Norske emoji-navn og nøkkelord: [Unicode CLDR](https://github.com/unicode-org/cldr)
+  (`annotations/no.xml`), © Unicode, Inc., under
+  [Unicode License v3](https://www.unicode.org/license.txt).
+- Emoji-grupper: [Unicode emoji-test.txt](https://unicode.org/Public/emoji/latest/emoji-test.txt).
+
 ### Legge til flere ord
 
 Dropp flere ord (ett per linje) i `static/extra_words.txt` - ingen kode må

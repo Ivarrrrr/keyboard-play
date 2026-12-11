@@ -17,7 +17,6 @@ aaserud
 aasheim
 aasland
 aass
-ab
 abadan
 abandonere
 abbed
@@ -167,7 +166,6 @@ absurditet
 absurdum
 abu
 abyssal
-ac
 acappellakor
 acappellasang
 acapulco
@@ -216,7 +214,6 @@ acyl
 acyla
 acylene
 acylet
-ad
 ada
 adagio
 adagioa
@@ -522,7 +519,6 @@ aeronaut
 aeroplan
 aerosol
 aerosolboks
-af
 afasi
 afasien
 afasiene
@@ -632,7 +628,6 @@ aftensvermer
 aftentrekning
 aftentur
 aftenutgave
-ag
 aga
 agape
 agapen
@@ -812,11 +807,9 @@ agurkene
 agurker
 agurksalat
 agurktid
-ah
 aha
 ahaopplevelse
 ahistorisk
-ai
 aids
 aidsen
 aidsene
@@ -858,7 +851,6 @@ ajourføring
 ajourhold
 ajourholde
 ajourholding
-ak
 akaba
 akababukta
 akademi
@@ -1349,7 +1341,6 @@ akvarium
 akvatint
 akvatisk
 akvedukt
-al
 ala
 alabama
 alabast
@@ -2131,7 +2122,6 @@ alvorstid
 alvorstung
 alvorstynga
 alvorstynget
-am
 ama
 amalgam
 amalgamasjon
@@ -2395,7 +2385,6 @@ amøbene
 amøber
 amøbisk
 amøboid
-an
 ana
 anabaptist
 anabol
@@ -3819,7 +3808,6 @@ aorta
 aortaen
 aortaene
 aortaer
-ap
 apa
 apal
 apalen
@@ -4050,7 +4038,6 @@ aptert
 apterte
 aquavit
 aquitaine
-ar
 ara
 araber
 arabere
@@ -4909,7 +4896,6 @@ arytmi
 arytmien
 arytmiene
 arytmier
-as
 asa
 asal
 asalbær
@@ -5537,7 +5523,6 @@ atypien
 atypiene
 atypier
 atypisk
-au
 aua
 aubergine
 aubert
@@ -7366,7 +7351,6 @@ ayatolla
 azorene
 azteker
 aztekisk
-ba
 babb
 babbel
 babbelet
@@ -9367,7 +9351,6 @@ bayrerne
 bayreuth
 bazooka
 bbc
-be
 beach
 beagle
 beaglen
@@ -11733,11 +11716,9 @@ beæret
 beærete
 beæring
 bfr
-bh
 bhutan
 bhutaner
 bhutansk
-bi
 bia
 biafraner
 biafransk
@@ -13094,8 +13075,6 @@ bjørnsonsk
 bjørnstad
 bjørnunge
 bjørnøya
-bk
-bl
 bla
 blackout
 blackpool
@@ -15904,8 +15883,6 @@ boyen
 boyene
 boyer
 boysenbær
-bq
-br
 bra
 braaten
 braathen
@@ -17800,7 +17777,6 @@ brøytestasjon
 brøytet
 brøytete
 brøyting
-bu
 bua
 bubehandling
 bubestyrer
@@ -18721,7 +18697,6 @@ buttons
 buttskjøt
 buttsveis
 buvika
-by
 byantikvar
 byarkitekt
 bybarn
@@ -19553,7 +19528,6 @@ båtutstilling
 båtutstyr
 båtvant
 båtvett
-bæ
 bæa
 bæene
 bæet
@@ -19701,7 +19675,6 @@ bæsjing
 bæskades
 bætsjler
 bætsjlergrad
-bø
 bøa
 bød
 bøddel
@@ -20080,7 +20053,6 @@ bøyningsform
 bøyningsklasse
 bøyningsspråk
 bøyningsverk
-ca
 cabernet
 cabincruiser
 cabinkrysser
@@ -20249,8 +20221,6 @@ catwalk
 cayenne
 caymanøyene
 ccm
-cd
-ce
 ceausescu
 cedille
 celeber
@@ -20360,8 +20330,6 @@ cesurer
 ceylon
 ceyloner
 ceylonsk
-cf
-cg
 chablis
 chaconne
 chamotte
@@ -20496,7 +20464,6 @@ chucken
 chuckene
 chucker
 chutney
-ci
 cia
 ciabatta
 cicero
@@ -20536,7 +20503,6 @@ cityen
 cityene
 cityer
 cityshorts
-cl
 clairobscur
 clairvoyance
 clairvoyant
@@ -20564,9 +20530,6 @@ clutchene
 clutcher
 clutching
 clutchpedal
-cm
-cn
-co
 cobol
 cockney
 cockpit
@@ -20698,8 +20661,6 @@ coyote
 coyoten
 coyotene
 coyoter
-cp
-cr
 crack
 cracke
 cracken
@@ -20774,9 +20735,7 @@ crêpe
 crêpen
 crêpene
 crêper
-cs
 csardas
-cu
 cuba
 cubaner
 cubansk
@@ -20829,7 +20788,6 @@ curlingstein
 curlingsteinen
 curlingsteiner
 cuxhaven
-cv
 cyan
 cyana
 cyanamid
@@ -20881,7 +20839,6 @@ cédille
 cøliaker
 cøliaki
 cøliakisk
-da
 daa
 dab
 dabb
@@ -21829,7 +21786,6 @@ daviten
 davitene
 daviter
 daværende
-db
 dbs
 ddr
 ddt
@@ -22944,12 +22900,9 @@ devonisk
 devonperiode
 devonsystem
 devot
-dg
-dh
 dhen
 dhene
 dher
-di
 dia
 diabetes
 diabeteskoma
@@ -23888,9 +23841,6 @@ djupål
 djupålen
 djupålene
 djupåler
-dk
-dl
-dm
 dna
 dnb
 dnc
@@ -25479,7 +25429,6 @@ drøyeste
 drøyhet
 drøying
 drøyt
-ds
 dsjinn
 dsjinnen
 dsjinnene
@@ -26091,7 +26040,6 @@ duvinga
 duvingen
 duvingene
 duvinger
-dv
 dvale
 dvaledrikk
 dvalen
@@ -26152,7 +26100,6 @@ dvergspett
 dvergspette
 dvergstjerne
 dvergvekst
-dy
 dya
 dyade
 dyaden
@@ -26564,7 +26511,6 @@ dytting
 dyvåt
 dyvåte
 dyvått
-då
 dåd
 dåden
 dådene
@@ -26670,7 +26616,6 @@ dægeren
 dægern
 dæven
 démarche
-dø
 død
 døda
 dødball
@@ -27092,7 +27037,6 @@ døyvete
 døyving
 düsseldorf
 düsseldorfer
-ea
 eagle
 east
 ebb
@@ -27123,7 +27067,6 @@ ecuadorianer
 ecuadoriansk
 ecuen
 ecuene
-ed
 eda
 edafisk
 edamer
@@ -27223,7 +27166,6 @@ eec
 een
 eene
 eer
-ef
 efedrin
 efemer
 efemere
@@ -27744,7 +27686,6 @@ eivind
 ejakulasjon
 ejakulere
 ejektor
-ek
 ekall
 ekallen
 ekallene
@@ -28239,7 +28180,6 @@ ekvivalens
 ekvivalent
 ekvivalentvekt
 ekvivalere
-el
 ela
 elan
 eland
@@ -28842,7 +28782,6 @@ elyseisk
 elysisk
 elzevir
 elzevirsk
-em
 emalje
 emaljelakk
 emaljen
@@ -29724,7 +29663,6 @@ eocenet
 eolisk
 eoliske
 eolsharpe
-ep
 epidemi
 epidemiologi
 epidemiologisk
@@ -30117,7 +30055,6 @@ ervervsløs
 ervervsmessig
 ervervsudyktig
 ervik
-es
 esau
 esbjerg
 eschatologi
@@ -30668,7 +30605,6 @@ etyn
 etyna
 etynene
 etynet
-eu
 eudaimonisme
 eudaimonistisk
 eufemisme
@@ -30747,7 +30683,6 @@ eutrof
 eutrofe
 eutrofiering
 eutroft
-ev
 eva
 evadatter
 evadrakt
@@ -30871,7 +30806,6 @@ evolusjonisme
 evolusjonist
 evolusjonær
 evy
-ex
 exa
 exe
 exede
@@ -30888,7 +30822,6 @@ exiter
 eydehavn
 eyeliner
 eøs
-fa
 faaberg
 fabel
 fabelaktig
@@ -32358,7 +32291,6 @@ faxen
 faxene
 faxer
 fbi
-fe
 fea
 feal
 feala
@@ -33670,7 +33602,6 @@ fettvalke
 fettvev
 feudal
 fevik
-ff
 fff
 fiane
 fiasko
@@ -35575,7 +35506,6 @@ fjøsrøkt
 fjøsrøkter
 fjøsstell
 fjøstid
-fl
 fla
 flaa
 flabb
@@ -37176,8 +37106,6 @@ fløytete
 fløytetone
 fløyting
 fløytist
-fm
-fn
 fnatt
 fnatta
 fnattene
@@ -40320,7 +40248,6 @@ fou
 foxterrier
 foxtrot
 foyer
-fr
 fra
 fraba
 frabad
@@ -42245,7 +42172,6 @@ ftalat
 ftalata
 ftalatene
 ftalatet
-fu
 fua
 fuen
 fuene
@@ -43197,7 +43123,6 @@ fôrplass
 fôrt
 fôrte
 fôrverk
-fø
 fød
 føda
 fødd
@@ -43664,7 +43589,6 @@ führer
 führere
 führeren
 führerne
-ga
 gaarder
 gabardin
 gabbro
@@ -44829,11 +44753,8 @@ gavotten
 gavottene
 gavotter
 gaza
-gb
-gd
 gdansk
 gdynia
-ge
 gear
 geara
 gearene
@@ -45419,7 +45340,6 @@ geysir
 geysiren
 geysirene
 geysirer
-gg
 ghana
 ghananer
 ghanansk
@@ -45428,7 +45348,6 @@ ghanesisk
 ghetto
 ghostwriter
 ghz
-gi
 gibbon
 gibbonen
 gibbonene
@@ -50238,7 +50157,6 @@ grøvst
 grøvste
 gründer
 grünerløkka
-gt
 guanin
 guanina
 guaninene
@@ -50972,8 +50890,6 @@ guyana
 guyaner
 guyansk
 gvarv
-gw
-gy
 gydja
 gydje
 gydjen
@@ -53513,8 +53429,6 @@ hawaiimønster
 hawaiisk
 hawaiiskjorte
 hawaisk
-hb
-he
 head
 heada
 heade
@@ -55637,8 +55551,6 @@ hevntrussel
 hevntørst
 hevntørstig
 hevstang
-hf
-hg
 hi
 hia
 hiatus
@@ -56645,11 +56557,7 @@ hjørnetann
 hjørnetomt
 hjørnetårn
 hjørungavåg
-hk
-hl
-hm
 hms
-ho
 hobby
 hobbybasis
 hobbybok
@@ -57972,8 +57880,6 @@ hovslag
 hovslager
 hovtang
 hryvnja
-hs
-hu
 hua
 hubro
 hubroen
@@ -59126,7 +59032,6 @@ hutuen
 hutuene
 hutuer
 huve
-hv
 hva
 hval
 hvalart
@@ -59459,7 +59364,6 @@ hvorved
 hvorvidt
 hvpu
 hwanghai
-hy
 hya
 hyasint
 hybel
@@ -59915,8 +59819,6 @@ hyttevegg
 hyttevindu
 hytteåpning
 hytting
-hz
-hå
 håa
 håball
 håballen
@@ -60349,7 +60251,6 @@ håvinga
 håvingen
 håvingene
 håvinger
-hæ
 hægebostad
 hægeland
 hæl
@@ -61312,7 +61213,6 @@ icing
 icingen
 icingene
 icinger
-id
 ida
 idag
 idaho
@@ -61786,7 +61686,6 @@ iktyolog
 iktyologi
 iktyologisk
 ikveld
-il
 ila
 ilagt
 ilagte
@@ -62300,7 +62199,6 @@ imøtekommenhet
 imøtekomming
 imøtese
 imøteseing
-in
 inadekvat
 inakseptabel
 inaktiv
@@ -64444,7 +64342,6 @@ invittene
 invitter
 involvere
 involvering
-io
 ioc
 iogt
 ion
@@ -64474,8 +64371,6 @@ iotaen
 iotaene
 iotaer
 iowa
-iq
-ir
 ira
 irak
 iraker
@@ -65156,7 +65051,6 @@ isøksene
 isøkser
 isørken
 isøvelse
-it
 itakisme
 italia
 italiener
@@ -69935,7 +69829,6 @@ kavlet
 kavlete
 kavring
 kayennepepper
-kb
 kcal
 kebab
 kebaben
@@ -70175,7 +70068,6 @@ key
 keyboard
 kfuk
 kfum
-kg
 kgb
 khaki
 khan
@@ -70991,7 +70883,6 @@ kiwi
 kiwien
 kiwiene
 kiwier
-kj
 kjak
 kjaka
 kjake
@@ -74113,7 +74004,6 @@ kløyving
 kløyvning
 kløyvsag
 kløyvt
-km
 kmi
 kna
 knabb
@@ -78030,9 +77920,7 @@ kovnes
 kovnet
 kovnete
 kovning
-kp
 kpm
-kr
 kra
 kraa
 kraal
@@ -80114,9 +80002,7 @@ krøttersti
 krøtterveg
 krøttervei
 krøyp
-ks
 ksse
-kt
 ktonisk
 ku
 kua
@@ -81383,7 +81269,6 @@ kuøyer
 kuøyet
 kuøyne
 kuøynene
-kv
 kvabb
 kvabbe
 kvabben
@@ -82458,7 +82343,6 @@ kvæve
 kvævende
 kvæver
 kvæves
-kw
 kwashiorkor
 kwh
 kybernetiker
@@ -82679,8 +82563,6 @@ kytordet
 kytt
 kytte
 kyushu
-kz
-kå
 kådd
 kådde
 kående
@@ -86233,7 +86115,6 @@ levret
 levrete
 levring
 lex
-lg
 lhasa
 li
 lia
@@ -87487,10 +87368,6 @@ ljøske
 ljøsken
 ljøskene
 ljøsker
-lk
-lm
-ln
-lo
 loa
 lobb
 lobba
@@ -88325,11 +88202,8 @@ lovutkast
 lovutvalg
 lovvedtak
 lovverk
-lp
-lr
 lsd
 lsk
-lu
 lua
 lubb
 lubba
@@ -89089,9 +88963,6 @@ luxene
 luxmeter
 luxor
 luzern
-lv
-lx
-ly
 lya
 lybekker
 lybsk
@@ -89799,7 +89670,6 @@ lyvinga
 lyvingen
 lyvingene
 lyvinger
-lå
 låg
 låga
 lågadel
@@ -90358,7 +90228,6 @@ læte
 lætene
 læter
 lætet
-lø
 løa
 løberg
 lød
@@ -93344,12 +93213,9 @@ mazda
 mazdaen
 mazdaene
 mazdaer
-mb
 mbit
-mc
 mccarthyisme
 mckinley
-md
 meander
 med
 meda
@@ -94947,10 +94813,8 @@ meyer
 mezzo
 mezzoforte
 mezzosopran
-mg
 mhm
 mhz
-mi
 mia
 miami
 michael
@@ -96443,16 +96307,12 @@ mjøsis
 mjøsisen
 mjøsisene
 mjøsiser
-ml
 mlle
-mm
 mme
 mmi
-mn
 mnemisk
 mnemoteknikk
 mnemoteknisk
-mo
 moa
 moabitt
 moaen
@@ -97804,9 +97664,6 @@ movert
 moverte
 mozartsk
 mozzarella
-mp
-ms
-mt
 mtb
 mtben
 mtbene
@@ -98614,9 +98471,6 @@ mutterne
 mutters
 mutthet
 muzak
-mv
-mw
-my
 myalgi
 myalgien
 myalgiene
@@ -99265,7 +99119,6 @@ mætt
 mætte
 méxico
 méxicogolfen
-mø
 møa
 møbel
 møbelet
@@ -99606,7 +99459,6 @@ møysomste
 møysomt
 müller
 münchen
-na
 nabb
 nabba
 nabbe
@@ -100661,9 +100513,6 @@ nazisymbol
 nazitida
 nazitiden
 naziuniform
-nb
-nd
-ne
 nea
 neandertaler
 nebb
@@ -101536,11 +101385,8 @@ newzealandsk
 newzealender
 newzealending
 ney
-ng
-nh
 nhh
 nho
-ni
 niagara
 niauge
 niaugen
@@ -101964,9 +101810,6 @@ nja
 nkl
 nkp
 nkr
-nm
-nn
-no
 noaide
 noaiden
 noaidene
@@ -102581,16 +102424,12 @@ novisene
 noviser
 novisiat
 novitet
-np
 nrf
 nrk
-ns
 nsb
-nt
 ntb
 nth
 ntnf
-nu
 nua
 nubb
 nubba
@@ -103661,7 +103500,6 @@ nåtling
 nåvel
 nåverdi
 nåværende
-næ
 nær
 nærarbeid
 nærbeslekta
@@ -103818,7 +103656,6 @@ nærværene
 nærværet
 nærøy
 næss
-nø
 nød
 nøda
 nødaggregat
@@ -104278,7 +104115,6 @@ obstipasjon
 obstruere
 obstruksjon
 obstruktiv
-od
 odalen
 odalisk
 odd
@@ -104362,7 +104198,6 @@ odør
 odøren
 odørene
 odører
-oe
 oecd
 offensiv
 offentlig
@@ -104458,7 +104293,6 @@ ohmske
 oho
 ohoi
 ohoy
-oi
 oia
 oie
 oiede
@@ -104614,7 +104448,6 @@ okulere
 okulær
 okulære
 okulært
-ol
 ola
 olabil
 olabilen
@@ -105810,7 +105643,6 @@ onyksen
 onyksene
 onykser
 oostende
-op
 opak
 opake
 opakt
@@ -106996,7 +106828,6 @@ opusa
 opusene
 opuset
 opusnummer
-or
 ora
 orakel
 orakelet
@@ -107492,7 +107323,6 @@ orv
 orva
 orvene
 orvet
-os
 osa
 osaka
 oscar
@@ -108433,7 +108263,6 @@ ozonlag
 ozonmåling
 ozonnedbryting
 ozonvennlig
-pa
 pac
 paca
 pace
@@ -109889,10 +109718,7 @@ pavevalg
 paviljong
 pavlovsk
 paz
-pb
-pc
 pcb
-pd
 peanøtt
 peanøttsmør
 pedagog
@@ -110798,11 +110624,9 @@ petumene
 petumer
 petunia
 peugeot
-pf
 pfalzgreve
 pfennig
 pfg
-ph
 philadelphia
 philips
 phnom
@@ -110811,7 +110635,6 @@ phon
 phonen
 phonene
 photoshoppe
-pi
 pia
 pianissimo
 pianist
@@ -112378,12 +112201,10 @@ pløyerne
 pløyes
 pløying
 pløyning
-pm
 pneumatikk
 pneumatisk
 pneumokokk
 pneumoni
-po
 pochere
 pocket
 pocketbok
@@ -113463,7 +113284,6 @@ pottøla
 pottølet
 poughkeepsie
 powerplay
-pr
 pragmatiker
 pragmatikk
 pragmatisk
@@ -115227,7 +115047,6 @@ prøysensk
 prøysser
 prøysserånd
 prøyssisk
-ps
 pseudomoderne
 pseudonym
 pseudotvilling
@@ -115282,7 +115101,6 @@ psykoterapi
 psykothriller
 psykotisk
 psykrometer
-pt
 ptolemeiker
 ptolemeisk
 ptro
@@ -115295,7 +115113,6 @@ ptroes
 ptroet
 ptroete
 ptrotte
-pu
 pub
 pubdrift
 pubeier
@@ -116596,7 +116413,6 @@ pæren
 pærene
 pærer
 pæretre
-pø
 pøbel
 pøbelaktig
 pøbelen
@@ -116730,7 +116546,6 @@ quizen
 quizene
 quizer
 quodlibet
-ra
 raa
 rabagast
 rabalder
@@ -117966,9 +117781,7 @@ razzia
 razziaen
 razziaene
 razziaer
-rb
 rbk
-re
 reading
 reagan
 reagens
@@ -120264,9 +120077,6 @@ revytekst
 revyvise
 rex
 reykjavik
-rf
-rg
-rh
 rhenium
 rhesus
 rhesusape
@@ -120282,7 +120092,6 @@ rhodesier
 rhodesisk
 rhodium
 rhône
-ri
 ria
 rial
 rib
@@ -121042,7 +120851,6 @@ rivostene
 rivoster
 riyadh
 rjukan
-rn
 rna
 rnaa
 rnaene
@@ -121806,7 +121614,6 @@ rovtann
 roy
 royalty
 royaltyinntekt
-ru
 rua
 rubank
 rubanken
@@ -122634,7 +122441,6 @@ ruvinga
 ruvingen
 ruvingene
 ruvinger
-rv
 rver
 rvere
 rveren
@@ -122643,7 +122449,6 @@ rvo
 rwanda
 rwander
 rwandisk
-ry
 rya
 rybs
 rybsen
@@ -122886,7 +122691,6 @@ ryttersport
 rytterstatue
 ryukyuøyene
 ryvingen
-rå
 råa
 råband
 råbanda
@@ -123956,7 +123760,6 @@ røytet
 røytete
 røyting
 rügen
-sa
 saab
 saaben
 saabene
@@ -125909,8 +125712,6 @@ savnetliste
 savnetmelding
 savning
 savoikål
-sb
-sc
 scampi
 scampien
 scampiene
@@ -128128,7 +127929,6 @@ sfæren
 sfærene
 sfærer
 sfærisk
-sg
 shabby
 shak
 shaka
@@ -136982,7 +136782,6 @@ sløyfete
 sløyfing
 sløying
 sløyt
-sm
 smadder
 smadr
 smadra
@@ -138145,7 +137944,6 @@ smøyes
 smøyg
 smøying
 smøystol
-sn
 snabb
 snabba
 snabbe
@@ -140454,7 +140252,6 @@ soyamel
 soyamjøl
 soyaolje
 soyasaus
-sp
 spa
 spaa
 spad
@@ -142597,11 +142394,9 @@ squaw
 squawen
 squawene
 squawer
-sr
 sri
 srilanker
 srilankisk
-ss
 sta
 stab
 stabb
@@ -146927,7 +146722,6 @@ støyttann
 støytte
 støytvis
 støytvåpen
-su
 sua
 subalpin
 subarktisk
@@ -147805,7 +147599,6 @@ suzuki
 suzukien
 suzukiene
 suzukier
-sv
 sva
 svaa
 svaber
@@ -152213,16 +152006,13 @@ taximonopol
 taxipassasjer
 taxisentral
 taxisjåfør
-tb
 tbc
 tbk
 tblisi
-tc
 tcdd
 tchad
 tchader
 tchadisk
-te
 teak
 teaken
 teakene
@@ -153770,7 +153560,6 @@ texansk
 texas
 texen
 texene
-th
 thai
 thaiboksing
 thaien
@@ -155822,8 +155611,6 @@ tjøresåpe
 tjørn
 tjørnblom
 tjøtta
-tl
-tm
 tnt
 to
 toa
@@ -159909,7 +159696,6 @@ trøytes
 trøyting
 trøytt
 trøytte
-ts
 tsar
 tsardømme
 tsaren
@@ -159940,8 +159726,6 @@ tsjuvasj
 tsjuvasjer
 tsjuvasjisk
 tsunami
-tt
-tu
 tua
 tuareg
 tuaregen
@@ -161008,7 +160792,6 @@ tværes
 tværet
 tværete
 tværing
-tw
 tweed
 tweeddress
 tweeden
@@ -161029,7 +160812,6 @@ twistes
 twistet
 twistete
 twostep
-ty
 tyd
 tyda
 tydal
@@ -161763,7 +161545,6 @@ tært
 tærte
 tættene
 tætter
-tø
 tøa
 tødd
 tødde
@@ -162238,7 +162019,6 @@ uavvendelig
 uavvendelighet
 uavviselig
 uavvitende
-ub
 ubalanse
 ubalansert
 ubarbert
@@ -162516,7 +162296,6 @@ ubøydest
 ubøydeste
 ubøyelig
 ubøyelighet
-ud
 udadlelig
 udanna
 udannet
@@ -163056,7 +162835,6 @@ ugunstig
 ugyldig
 ugyldiggjøre
 ugyldighet
-uh
 uha
 uhandgripelig
 uhandterlig
@@ -163202,7 +162980,6 @@ ujevnt
 ujorda
 ujordet
 ujordisk
-uk
 uka
 ukameratslig
 ukarismatisk
@@ -163376,7 +163153,6 @@ ukyssa
 ukysset
 ukysst
 ukysste
-ul
 ula
 ulada
 uladd
@@ -164703,7 +164479,6 @@ uovertreffelig
 uovertruffen
 uoverveid
 uovervinnelig
-up
 upakka
 upakket
 upar
@@ -168076,7 +167851,6 @@ uutviklethet
 uutviskelig
 uutvokst
 uutømmelig
-uv
 uvaksinert
 uvalgbar
 uvane
@@ -168239,7 +168013,6 @@ uøvde
 uøvede
 uøvet
 uøvete
-va
 vaasa
 vabb
 vabba
@@ -172794,7 +172567,6 @@ vevstue
 vevstype
 vevsvæske
 vevteknikk
-vg
 vhf
 vhs
 vi
@@ -174539,7 +174311,6 @@ viviseksjon
 viviseksjonist
 vivisektør
 vladivostok
-vm
 vodka
 vodkaen
 vodkaene
@@ -175312,7 +175083,6 @@ vurderingsmåte
 vurderingsnorm
 vurderingssak
 vvs
-vy
 vyen
 vyene
 vyer
@@ -175320,7 +175090,6 @@ vyrk
 vyrke
 vyrkt
 värmland
-vå
 våa
 våbønn
 våbønna
@@ -175969,8 +175738,6 @@ wattmeter
 wattsk
 wattske
 watutsi
-wb
-wc
 weasel
 weaselen
 weaselene
@@ -176026,7 +175793,6 @@ westernserie
 westfalen
 westfalsk
 westminster
-wh
 whig
 whigen
 whigene
@@ -176150,7 +175916,6 @@ xantoma
 xantomene
 xantomer
 xantomet
-xe
 xenie
 xenien
 xeniene
@@ -176207,8 +175972,6 @@ yawl
 yawlen
 yawlene
 yawler
-yb
-yd
 ydd
 ydda
 ydde
@@ -176243,7 +176006,6 @@ yeti
 yetien
 yetiene
 yetier
-yl
 yla
 yle
 ylende
@@ -176439,7 +176201,6 @@ yppingen
 yppingene
 yppinger
 ypsilon
-yr
 yra
 yre
 yrede
@@ -176573,7 +176334,6 @@ yrnest
 yrneste
 yrt
 yrte
-ys
 yst
 ysta
 ystad
@@ -176605,7 +176365,6 @@ ystingene
 ystinger
 ystlene
 ystler
-yt
 yta
 yte
 ytede
@@ -176772,7 +176531,6 @@ zloty
 zlotyen
 zlotyene
 zlotymynt
-zn
 zodiak
 zodiakal
 zodiakallys
@@ -176827,7 +176585,6 @@ zoomlinse
 zoomobjektiv
 zoonose
 zorilla
-zr
 zulu
 zulubevegelse
 zuludominert
@@ -176853,7 +176610,6 @@ zymologi
 zürich
 äland
 ästersund
-åa
 åbit
 åbiten
 åbitene
@@ -176865,7 +176621,6 @@ zürich
 åbryent
 ådalen
 ådalsbruk
-åe
 åede
 åen
 ående
@@ -176904,10 +176659,8 @@ zürich
 ågringen
 ågringene
 ågringer
-åh
 åhå
 åja
-åk
 åka
 åke
 åkende
@@ -177506,7 +177259,6 @@ zürich
 åsynjen
 åsynjene
 åsynjer
-åt
 åta
 åtak
 åtaka
@@ -177651,7 +177403,6 @@ zürich
 ægiden
 ægidene
 ægider
-ær
 æra
 æraen
 æraene
@@ -177809,9 +177560,6 @@ zürich
 æven
 ævene
 æver
-én
-òg
-ød
 øda
 øde
 ødede
@@ -177886,7 +177634,6 @@ zürich
 øie
 øien
 øivind
-øk
 øka
 øke
 økede
@@ -178260,7 +178007,6 @@ zürich
 ølvommen
 ølvommene
 ølvommer
-øm
 ømfintlig
 ømfintlighet
 ømhet
@@ -178331,7 +178077,6 @@ zürich
 ønskte
 ønskverdig
 ønskverdighet
-ør
 øra
 øre
 øreakupunktur
@@ -178530,7 +178275,6 @@ zürich
 ørtugen
 ørtugene
 ørtuger
-øs
 øsa
 øse
 øsefat
@@ -178684,7 +178428,6 @@ zürich
 østtysk
 østtysker
 østvendt
-øv
 øvd
 øvde
 øve
