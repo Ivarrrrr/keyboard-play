@@ -157,21 +157,39 @@ const WORDS = new Set([
 ]);
 
 /**
- * Fetch extra_words.txt (same file the Python version uses) and merge it
- * into WORDS in place. Safe to call even if the file is missing/empty -
- * resolves either way, never rejects, so startup never hangs or crashes
- * over an optional file.
+ * Fetch a text file (one entry per line) and add every line, lowercased,
+ * to `target` in place. Never throws - a missing/broken file just means
+ * fewer words, never a crashed or hung startup.
  */
-async function loadExtraWords() {
+async function _loadListInto(url, target) {
   try {
-    const res = await fetch("static/extra_words.txt", { cache: "no-store" });
+    const res = await fetch(url, { cache: "force-cache" });
     if (!res.ok) return;
     const text = await res.text();
     for (const line of text.split("\n")) {
       const w = line.trim().toLowerCase();
-      if (w) WORDS.add(w);
+      if (w) target.add(w);
     }
   } catch (err) {
-    console.warn("kids-letter-computer: could not load extra_words.txt", err);
+    console.warn("kids-letter-computer: could not load " + url, err);
   }
+}
+
+/**
+ * Load the optional word lists and merge them in place:
+ *   - extra_words.txt   hand-maintained extras (no-code way to add words)
+ *   - dictionary_no.txt Norwegian Bokmål dictionary (~180k words), generated
+ *                       from Norsk ordbank (Språkbanken, Nasjonalbiblioteket,
+ *                       CC BY 4.0) - base forms plus inflections of short words
+ *   - names_no.txt      Norwegian first names, from SSB table 10501 (Personer,
+ *                       etter jente- eller guttenavn; names borne by 200+
+ *                       people in any year 2013-2025), hyphens removed
+ * Names win over words (NAMES is checked first in emoji.js).
+ */
+async function loadExtraWords() {
+  await Promise.all([
+    _loadListInto("static/extra_words.txt", WORDS),
+    _loadListInto("static/dictionary_no.txt", WORDS),
+    _loadListInto("static/names_no.txt", NAMES),
+  ]);
 }

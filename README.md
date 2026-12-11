@@ -87,6 +87,25 @@ Vil du justere noe (bakgrunnsfarger, hvor lenge en fargeord-overstyring
 varer, hvor mange emoji-effekter som kan kjøre samtidig, osv.) - alt sånt bor
 i `static/config.js`, akkurat som `config.py` gjorde i pygame-versjonen.
 
+### Ordbok og navn (store lister)
+
+Ved oppstart lastes også to store lister (se `loadExtraWords()` i `words.js`):
+
+- `static/dictionary_no.txt` - ca. 179 000 norske bokmålsord (grunnformer, pluss
+  bøyningsformer av korte ord som "katten", "hundene", "løp").
+- `static/names_no.txt` - ca. 2 100 norske fornavn (hyphen fjernet, så
+  "Anne-Marie" blir "annemarie").
+
+Kilder:
+
+- Ordbok: [Norsk ordbank (bokmål 2005)](https://www.nb.no/sprakbanken/ressurskatalog/en/oai-nb-no-sbr-5/),
+  Språkbanken, Nasjonalbiblioteket, lisens
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Filtrert og
+  sammenstilt for dette prosjektet.
+- Navn: [SSB tabell 10501](https://www.ssb.no/statbank/table/10501) (personer
+  etter fornavn, alle navn brukt av minst 200 personer i et av årene
+  2013-2025). SSB publiserer ikke sjeldnere navn.
+
 ### Legge til flere ord
 
 Dropp flere ord (ett per linje) i `static/extra_words.txt` - ingen kode må
